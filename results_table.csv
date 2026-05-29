@@ -1,0 +1,5 @@
+Condition,Train Accuracy,Validation Accuracy,Overfitting Gap
+Baseline,93.17,70.04,23.13
+BatchNorm,94.22,71.62,22.6
+BN + Dropout,81.0,72.98,8.02
+BN + Dropout + Aug,67.57,70.4,-2.83

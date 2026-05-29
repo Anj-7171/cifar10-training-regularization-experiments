@@ -1,0 +1,17 @@
+# datasets
+data/
+*.tar.gz
+
+# environments
+venv/
+.venv/
+
+# python cache
+__pycache__/
+*.pyc
+
+# notebooks checkpoints
+.ipynb_checkpoints/
+
+# outputs (optional but recommended)
+results/
