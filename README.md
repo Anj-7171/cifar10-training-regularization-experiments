@@ -6,6 +6,9 @@ A PyTorch-based image classification project that investigates the impact of dif
 
 Deep neural networks often suffer from overfitting when trained on limited datasets. This project explores how various regularization methods improve model generalization and classification performance on CIFAR-10.
 
+<img width="2240" height="1261" alt="image" src="https://github.com/user-attachments/assets/ec4ed3fe-e193-45a6-a0cb-82c673100a1c" />
+
+
 The experiments compare training behavior, validation performance, and loss convergence under different regularization settings.
 
 ---
@@ -162,6 +165,8 @@ Loss visualization:
 ```text
 results_loss_plot.png
 ```
+<img width="1200" height="800" alt="image" src="https://github.com/user-attachments/assets/97a3c36b-af71-457e-976f-53f8957d76e7" />
+
 
 Metrics evaluated include:
 
@@ -169,6 +174,9 @@ Metrics evaluated include:
 - Validation Loss
 - Training Accuracy
 - Validation Accuracy
+
+  <img width="556" height="221" alt="image" src="https://github.com/user-attachments/assets/95d29459-523a-4ff5-99e1-d7d93999b47f" />
+
 
 ---
 
